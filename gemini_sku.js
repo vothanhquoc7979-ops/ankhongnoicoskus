@@ -38,7 +38,7 @@ var MAP = [
 
   // --- Kieu B: doi sang goi 3 thang (bo dau // o duoi neu muon dung kieu B) ---
   // ,["g1.ios.ai.2tb.m.1month_ip_90p.acq", "com.google.gemini.2tb.ai.m.3month_ip_99p"]
-  // ,["com.google.gemini.2tb.ai.m.1month_ip_99p", "com.google.gemini.2tb.ai.m.3month_ip_99p"]
+  ["com.google.gemini.2tb.ai.m.1month_ip_99p", "com.google.gemini.2tb.ai.m.3month_ip_99p"]
   // ,["com.google.gemini.2tb.ai.m.1month_ip_90p", "com.google.gemini.2tb.ai.m.3month_ip_99p"]
 ];
 
