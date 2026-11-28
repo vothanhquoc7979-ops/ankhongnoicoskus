@@ -33,8 +33,8 @@ var CONFIG = {
 // Chon 1 trong 2 kieu doi (bo comment nhom may muon dung, comment nhom con lai).
 var MAP = [
   // --- Kieu A: doi sang goi "_eft" ---
-  ["g1.ios.ai.2tb.m.1month_ip_90p.acq", "g1.ios.2tb.ai.m.1month_eft"],
-  ["g1.ios.ai.2tb.m.1month_ip_90p", "g1.ios.2tb.ai.m.1month_eft"]
+  // ,["g1.ios.ai.2tb.m.1month_ip_90p.acq", "g1.ios.2tb.ai.m.1month_eft"],
+  // ,["g1.ios.ai.2tb.m.1month_ip_90p", "g1.ios.2tb.ai.m.1month_eft"]
 
   // --- Kieu B: doi sang goi 3 thang (bo dau // o duoi neu muon dung kieu B) ---
   // ,["g1.ios.ai.2tb.m.1month_ip_90p.acq", "com.google.gemini.2tb.ai.m.3month_ip_99p"]
